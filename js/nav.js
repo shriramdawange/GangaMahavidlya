@@ -54,11 +54,11 @@
           Departments <span class="material-symbols-outlined">expand_more</span>
         </button>
         <div class="dropdown-menu" role="menu">
-          <a href="dept-ba-civil.html"        data-page="dept-ba-civil"><span class="material-symbols-outlined">gavel</span>B.A. Civil Services</a>
-          <a href="dept-bsc-hospitality.html" data-page="dept-bsc-hospitality"><span class="material-symbols-outlined">restaurant</span>B.Sc. Hospitality</a>
-          <a href="dept-bba.html"             data-page="dept-bba"><span class="material-symbols-outlined">trending_up</span>BBA</a>
-          <a href="dept-bcom.html"            data-page="dept-bcom"><span class="material-symbols-outlined">payments</span>B.Com</a>
-          <a href="dept-mlib.html"            data-page="dept-mlib"><span class="material-symbols-outlined">menu_book</span>M.Lib</a>
+          <a href="dept-ba-civil.html" data-page="dept-ba-civil"><span class="material-symbols-outlined">menu_book</span>B.A.</a>
+          <a href="dept-bcom.html" data-page="dept-bcom"><span class="material-symbols-outlined">payments</span>B.Com</a>
+          <a href="dept-bsc-hospitality.html" data-page="dept-bsc-hospitality"><span class="material-symbols-outlined">science</span>B.Sc.</a>
+          <a href="dept-bsc-hospitality.html" data-page="dept-bsc-hospitality"><span class="material-symbols-outlined">hotel</span>Hotel Management & Technology</a>
+          <a href="dept-bsc-hospitality.html" data-page="dept-bsc-hospitality"><span class="material-symbols-outlined">restaurant</span>Catering</a>
         </div>
       </div>
 
@@ -134,11 +134,11 @@
     <a href="principal-desk.html"  data-page="principal-desk"><span class="material-symbols-outlined">person</span>Principal's Desk</a>
     <a href="faculty.html"         data-page="faculty"><span class="material-symbols-outlined">groups</span>Faculty Details</a>
     <div class="mobile-nav-section">Departments</div>
-    <a href="dept-ba-civil.html"        data-page="dept-ba-civil"><span class="material-symbols-outlined">gavel</span>B.A. Civil Services</a>
-    <a href="dept-bsc-hospitality.html" data-page="dept-bsc-hospitality"><span class="material-symbols-outlined">restaurant</span>B.Sc. Hospitality</a>
-    <a href="dept-bba.html"             data-page="dept-bba"><span class="material-symbols-outlined">trending_up</span>BBA</a>
-    <a href="dept-bcom.html"            data-page="dept-bcom"><span class="material-symbols-outlined">payments</span>B.Com</a>
-    <a href="dept-mlib.html"            data-page="dept-mlib"><span class="material-symbols-outlined">menu_book</span>M.Lib</a>
+            <a href="dept-ba-civil.html" data-page="dept-ba-civil"><span class="material-symbols-outlined">menu_book</span>B.A.</a>
+            <a href="dept-bcom.html" data-page="dept-bcom"><span class="material-symbols-outlined">payments</span>B.Com</a>
+            <a href="dept-bsc-hospitality.html" data-page="dept-bsc-hospitality"><span class="material-symbols-outlined">science</span>B.Sc.</a>
+            <a href="dept-bsc-hospitality.html" data-page="dept-bsc-hospitality"><span class="material-symbols-outlined">hotel</span>Hotel Management & Technology</a>
+            <a href="dept-bsc-hospitality.html" data-page="dept-bsc-hospitality"><span class="material-symbols-outlined">restaurant</span>Catering</a>
     <a href="admissions.html"           data-page="admissions"><span class="material-symbols-outlined">how_to_reg</span>Admissions</a>
     <div class="mobile-nav-section">Activities</div>
     <a href="activities-guest.html"        data-page="activities-guest"><span class="material-symbols-outlined">mic</span>Guest Lectures</a>
@@ -197,13 +197,13 @@
     </div>
     <div class="footer-col">
       <h4>Courses Offered</h4>
-      <ul>
-        <li><a href="dept-ba-civil.html">B.A. Civil Services (3 Yrs)</a></li>
-        <li><a href="dept-bsc-hospitality.html">B.Sc. Hospitality Studies (3 Yrs)</a></li>
-        <li><a href="dept-bba.html">BBA (3 Yrs)</a></li>
-        <li><a href="dept-bcom.html">B.Com (3 Yrs)</a></li>
-        <li><a href="dept-mlib.html">M.Lib (Library Science)</a></li>
-      </ul>
+            <ul>
+              <li><a href="dept-ba-civil.html">B.A. (3 Yrs)</a></li>
+              <li><a href="dept-bcom.html">B.Com (3 Yrs)</a></li>
+              <li><a href="dept-bsc-hospitality.html">B.Sc. (3 Yrs)</a></li>
+              <li><a href="dept-bsc-hospitality.html">Hotel Management & Technology (3 Yrs)</a></li>
+              <li><a href="dept-bsc-hospitality.html">Catering (3 Yrs)</a></li>
+            </ul>
     </div>
     <div class="footer-col">
       <h4>Important Links</h4>
@@ -267,7 +267,7 @@
     // Highlight parent dropdown if child is active
     const pageGroups = {
       'about-college': 'about', 'governing-body': 'about', 'principal-desk': 'about', 'faculty': 'about',
-      'dept-ba-civil': 'dept', 'dept-bsc-hospitality': 'dept', 'dept-bba': 'dept', 'dept-bcom': 'dept', 'dept-mlib': 'dept',
+      'dept-ba-civil': 'dept', 'dept-bsc-hospitality': 'dept', 'dept-bcom': 'dept',
       'activities-guest': 'activities', 'activities-achievements': 'activities', 'activities-events': 'activities',
       'committee-iqac': 'committee', 'committee-library': 'committee', 'committee-antiragging': 'committee',
       'committee-career': 'committee', 'committee-development': 'committee', 'committee-grievance': 'committee',
